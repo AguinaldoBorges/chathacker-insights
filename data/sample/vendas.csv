@@ -1,0 +1,11 @@
+mes,vendedor,produto,regiao,receita,quantidade
+Janeiro,Ana,Plano Pro,Sul,12000,12
+Janeiro,Bruno,Plano Basic,Sudeste,6000,20
+Fevereiro,Ana,Plano Pro,Sul,15000,15
+Fevereiro,Carlos,Plano Enterprise,Nordeste,28000,4
+Marco,Bruno,Plano Basic,Sudeste,7500,25
+Marco,Carlos,Plano Enterprise,Nordeste,35000,5
+Abril,Ana,Plano Pro,Sul,18000,18
+Abril,Daniela,Plano Basic,Centro-Oeste,9000,30
+Maio,Daniela,Plano Pro,Centro-Oeste,16000,16
+Maio,Carlos,Plano Enterprise,Nordeste,42000,6
